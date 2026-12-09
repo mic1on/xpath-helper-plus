@@ -1,0 +1,107 @@
+name: Bug report
+description: The Side Panel, element picker, or generated XPath does not behave as expected.
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. A reproducible page and the exact XPath involved are what make these fixable.
+
+        Please do not report security problems here — see [SECURITY.md](https://github.com/mic1on/xpath-helper-plus/blob/main/SECURITY.md).
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checklist
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+        - label: I reproduced this with a fresh `pnpm build` of the latest `main`, not only with an older copy of the extension.
+          required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the observed behaviour and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the page URL, or a minimal HTML snippet that reproduces the problem.
+      placeholder: |
+        1. Load the extension with `pnpm build` and open `extension/` in chrome://extensions
+        2. Open https://example.com/...
+        3. Hold Shift and hover the target element
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: xpath
+    attributes:
+      label: XPath and target HTML
+      description: The expression shown in the editor, plus the markup it was generated from or evaluated against. Redact anything private.
+      placeholder: |
+        //div[@class="card"][2]/button
+
+        <div class="card"><button id="save">Save</button></div>
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version
+      description: Shown on the extension card in `chrome://extensions`, or in `package.json`.
+      placeholder: 2.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: chrome-version
+    attributes:
+      label: Chrome version
+      description: From `chrome://version`. Chrome 116+ is required for the Side Panel API.
+      placeholder: 131.0.6778.86
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - ChromeOS
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console output or screenshots
+      description: |
+        Errors from the Side Panel DevTools (right-click the panel → Inspect) or the service worker console
+        (`chrome://extensions` → Details → service worker). Drag screenshots into this field.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Iframes, list mode, theme, or locale settings that seem relevant.
+    validations:
+      required: false
