@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/mic1on/xpath-helper-plus/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately instead of opening a public issue.
