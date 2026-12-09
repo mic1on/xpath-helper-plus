@@ -37,7 +37,7 @@
     "@antfu/eslint-config": "^4.19.0",
     "@types/chrome": "^0.3.10",
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^20.19.43",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^5.2.4",
     "chokidar": "^4.0.3",
     "cross-env": "^7.0.3",
