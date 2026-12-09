@@ -29,7 +29,7 @@
     "test:e2e": "bash scripts/e2e-ego.sh"
   },
   "dependencies": {
-    "@vueuse/core": "^12.8.2",
+    "@vueuse/core": "^15.1.0",
     "vue": "^3.2.25",
     "xpath-to-css": "^1.1.0"
   },
