@@ -48,7 +48,7 @@
     "kolorist": "^1.8.0",
     "npm-run-all": "^4.1.5",
     "rimraf": "^6.1.4",
-    "typescript": "~5.9.3",
+    "typescript": "~6.0.3",
     "unocss": "^66.13.1",
     "unplugin-auto-import": "^20.3.0",
     "unplugin-vue-components": "^32.1.0",
