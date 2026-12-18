@@ -38,3 +38,9 @@ jobs:
 
       - name: Unit tests
         run: pnpm test:unit
+
+      - name: Build
+        run: pnpm build
+
+      - name: Bundle contract
+        run: pnpm test:contract

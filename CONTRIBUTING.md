@@ -30,12 +30,13 @@ For development, run `pnpm dev`. It clears previous output, watches the Side Pan
 | `pnpm lint` | ESLint (`@antfu/eslint-config`) |
 | `pnpm typecheck` | `vue-tsc --noEmit` |
 | `pnpm test:unit` | Vitest unit tests from `tests/unit/**/*.spec.ts` (jsdom) |
+| `pnpm test:contract` | Browser-free manifest/bundle assertions against a completed `pnpm build` |
 | `pnpm test:e2e` | Builds the extension, serves it on port 3303, and drives the Side Panel and production content bundle in Ego Lite |
 | `pnpm release:pack` | Build plus `release/*.zip` packaging |
 
-`pnpm test:e2e` requires the `ego-browser` CLI on `PATH`; it is not installed by `pnpm install`.
+`pnpm test:e2e` requires the `ego-browser` CLI on `PATH`; it is not installed by `pnpm install`. Its browser-free half lives in `scripts/assert-bundle-contract.mjs` and runs on its own as `pnpm test:contract`.
 
-Before opening a pull request, run `pnpm lint`, `pnpm typecheck`, and `pnpm test:unit`; run `pnpm test:e2e` when you touched the Side Panel, messaging, or content script. CI runs lint, typecheck, and unit tests before building.
+Before opening a pull request, run `pnpm lint`, `pnpm typecheck`, and `pnpm test:unit`; run `pnpm test:e2e` when you touched the Side Panel, messaging, or content script. CI runs lint, typecheck, and unit tests, then builds and runs the bundle contract check.
 
 ## Project layout
 

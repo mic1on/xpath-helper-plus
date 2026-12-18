@@ -26,6 +26,7 @@
     "typecheck": "vue-tsc --noEmit",
     "test": "vitest run",
     "test:unit": "vitest run",
+    "test:contract": "node scripts/assert-bundle-contract.mjs",
     "test:e2e": "bash scripts/e2e-ego.sh"
   },
   "dependencies": {

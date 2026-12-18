@@ -122,6 +122,9 @@ jobs:
 
       - run: pnpm build
 
+      - name: Bundle contract
+        run: pnpm test:contract
+
       - name: Package release
         run: node scripts/package-release.mjs
 
