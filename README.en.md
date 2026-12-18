@@ -44,7 +44,7 @@ The extension is currently distributed as source rather than through the Chrome 
 
 ### Requirements
 
-- Node.js 20+
+- Node.js 22.22+ (24.x needs 24.15+)
 - pnpm 10+
 - Chrome 116+ for the `sidePanel.open()` API
 
