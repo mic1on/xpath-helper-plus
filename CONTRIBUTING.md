@@ -4,7 +4,7 @@ Thanks for helping. This is a Chrome MV3 extension built on the [Vitesse WebExt]
 
 ## Requirements
 
-- Node.js 22.22 or newer (`engines.node`; 24.x needs 24.15+)
+- Node.js 22.22 or newer (`engines.node`; 24.x needs 24.15+). The repository root has a `.nvmrc` pinning `22.22.2` (the jsdom 31 `^22.22.2` floor and the CI 22.x line), so `nvm use` or `fnm use` selects it. Node 24.0–24.14 is not supported: jsdom 31's `engines` is `^24.15.0`.
 - pnpm 10.28.1 (`packageManager` in `package.json`)
 - Chrome 116 or newer, for the Side Panel API
 
