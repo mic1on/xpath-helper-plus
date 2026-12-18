@@ -7,7 +7,7 @@
   "packageManager": "pnpm@10.28.1",
   "description": "Generate, evaluate, and inspect XPath expressions directly on any page.",
   "engines": {
-    "node": ">=20"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "dev": "pnpm clear && cross-env NODE_ENV=development run-p dev:*",

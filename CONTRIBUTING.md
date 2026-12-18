@@ -4,7 +4,7 @@ Thanks for helping. This is a Chrome MV3 extension built on the [Vitesse WebExt]
 
 ## Requirements
 
-- Node.js 20 or newer (`engines.node`)
+- Node.js 22.22 or newer (`engines.node`; 24.x needs 24.15+)
 - pnpm 10.28.1 (`packageManager` in `package.json`)
 - Chrome 116 or newer, for the Side Panel API
 
