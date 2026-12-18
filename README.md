@@ -44,7 +44,7 @@ Chrome 内部页面、Chrome 应用商店等受限页面不允许注入内容脚
 
 ### 环境要求
 
-- Node.js 20+
+- Node.js 22.22+（24 线需 24.15+）
 - pnpm 10+
 - Chrome 116+，用于 `sidePanel.open()` API
 
