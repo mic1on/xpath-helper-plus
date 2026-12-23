@@ -43,8 +43,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       '@vitejs/plugin-vue':
-        specifier: ^5.2.4
-        version: 5.2.4(vite@6.4.6(@types/node@26.6.12)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))
+        specifier: ^6.1.2
+        version: 6.1.2(vite@6.4.6(@types/node@26.6.12)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))
       chokidar:
         specifier: ^4.0.3
         version: 4.0.3
@@ -1108,12 +1108,12 @@ packages:
     peerDependencies:
       vite: ^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0 || ^8.0.0-0
 
-  '@vitejs/plugin-vue@5.2.4':
-    resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
-    engines: {node: ^18.0.0 || >=20.0.0}
+  '@vitejs/plugin-vue@6.1.2':
+    resolution: {integrity: sha512-y8jggAgWIHNKA9/L15iEosqYrxIev4pj2akrYMfJ2VSLpLjRSJOakEj36g/QF1pxwN+I68B1PfayJ6kPREBdAA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: ^5.0.0 || ^6.0.0
-      vue: ^3.2.25
+      vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vitest/eslint-plugin@1.6.27':
     resolution: {integrity: sha512-X1RCAfwbatG4GFbJ/1PIHP9MSZMt0JJThqbYID+vS4L783k6QGlLPe421wQE8dHXuGCcenVLsydiM4qzsYWxhg==}
@@ -4162,8 +4162,9 @@ snapshots:
       - ocache
       - srvx
 
-  '@vitejs/plugin-vue@5.2.4(vite@6.4.6(@types/node@26.6.12)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.1.2(vite@6.4.6(@types/node@26.6.12)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
+      '@rolldown/pluginutils': 1.1.2
       vite: 6.4.6(@types/node@26.6.12)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0)
       vue: 3.5.47(typescript@6.0.3)
 

@@ -39,7 +39,7 @@
     "@types/chrome": "^0.3.10",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^26.6.12",
-    "@vitejs/plugin-vue": "^5.2.4",
+    "@vitejs/plugin-vue": "^6.1.2",
     "chokidar": "^4.0.3",
     "cross-env": "^10.1.0",
     "eslint": "^9.34.0",
